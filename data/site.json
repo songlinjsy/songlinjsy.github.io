@@ -181,41 +181,6 @@
       "siteUrl": "lktodo/"
     },
     {
-      "id": "mifeng",
-      "isExample": false,
-      "platforms": [
-        "iPhone"
-      ],
-      "ascLocales": [
-        "zh-Hans",
-        "zh-Hant"
-      ],
-      "accent": {
-        "from": "#10b981",
-        "to": "#0ea5e9"
-      },
-      "locales": {
-        "zh-Hans": {
-          "name": "哇卡视频制作-卡点视频&图片编辑",
-          "tagline": "",
-          "blurb": "",
-          "highlights": []
-        },
-        "en": {
-          "name": "哇卡视频制作-卡点视频&图片编辑",
-          "tagline": "",
-          "blurb": "",
-          "highlights": []
-        }
-      },
-      "appleId": "1575699017",
-      "bundleId": "quick.vjian.mifeng",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/1c/68/b2/1c68b2b2-3e29-53dd-3b72-cf660b977d85/Icon-60@2x.png.png/512x512bb.png",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id1575699017",
-      "order": 3,
-      "siteUrl": "mifeng/"
-    },
-    {
       "id": "pass",
       "isExample": false,
       "platforms": [
@@ -248,7 +213,7 @@
       "bundleId": "yinsu.quick.pass",
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/91/35/3a/91353aeb-35ee-5862-da29-884df79cff5e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
       "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%80%E9%94%AE%E6%8D%A2%E6%9C%BA-%E6%89%8B%E6%9C%BA%E5%85%8B%E9%9A%86%E4%B8%93%E5%AE%B6/id1560292405?uo=4",
-      "order": 4,
+      "order": 3,
       "siteUrl": "pass/"
     }
   ]
