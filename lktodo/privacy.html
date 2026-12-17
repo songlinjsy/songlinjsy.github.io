@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>锁屏待办-实时查看待办清单 - 隐私政策</title>
+    <script>
+    window.DOC_TITLES = {"zh-Hans": "锁屏待办-实时查看待办清单 - 隐私政策", "zh-Hant": "鎖屏待辦-即時查看待辦清單 - 隱私政策", "en": "Lock Screen To-Do - Privacy Policy"};
+    (function () {
+      var KEY = "suopingdaiban-doc-lang";
+      var SUPPORTED = ["zh-Hans", "zh-Hant", "en"];
+      var HTML_LANG = { "zh-Hans": "zh-CN", "en": "en", "zh-Hant": "zh-TW" };
+      var lang = "zh-Hans";
+      try {
+        var q = new URLSearchParams(window.location.search).get("lang");
+        if (SUPPORTED.indexOf(q) !== -1) lang = q;
+        else {
+          var saved = localStorage.getItem(KEY);
+          if (SUPPORTED.indexOf(saved) !== -1) lang = saved;
+        }
+      } catch (e) {}
+      document.documentElement.lang = HTML_LANG[lang] || "zh-CN";
+      document.documentElement.setAttribute("data-doc-lang", lang);
+      var titles = window.DOC_TITLES || {};
+      if (titles[lang]) document.title = titles[lang];
+    })();
+    </script>
+
+    <style>
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Hiragino Sans CNS", "Noto Sans CJK SC", "Noto Sans CJK TC", "Helvetica Neue", sans-serif;
+            line-height: 1.75;
+            color: #e8eaed;
+            background: #12141a;
+            padding: 72px 16px 56px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #1a1d26;
+            border: 1px solid #2c3140;
+            border-radius: 16px;
+            padding: 36px 28px;
+        }
+        h1 { font-size: 24px; margin-bottom: 8px; color: #f4f6fb; font-weight: 700; }
+        h2 { font-size: 17px; margin: 28px 0 10px; color: #f4f6fb; font-weight: 650; }
+        .meta { color: #9aa3b5; font-size: 14px; margin-bottom: 20px; }
+        p, li { font-size: 15px; color: #d5dae4; margin-bottom: 10px; }
+        ul, ol { padding-left: 20px; margin-bottom: 12px; }
+        a { color: #8bb4ff; }
+        a:hover { color: #b9d0ff; }
+        .highlight {
+            background: #222734;
+            border-left: 3px solid #6f8cff;
+            padding: 12px 16px;
+            border-radius: 4px;
+            margin: 16px 0 20px;
+        }
+        .highlight p { margin-bottom: 0; color: #e8eaed; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; font-size: 14px; }
+        th, td { border: 1px solid #2c3140; padding: 8px 12px; text-align: left; color: #d5dae4; vertical-align: top; }
+        th { background: #222734; color: #f4f6fb; }
+        .footer-nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid #2c3140; font-size: 14px; }
+        .home-links a { display: block; margin: 14px 0; font-size: 17px; text-decoration: none; }
+        .home-links a:hover { text-decoration: underline; }
+        .placeholder { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+        .lang-switch {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            z-index: 20;
+        }
+        .lang-switch select {
+            appearance: none;
+            -webkit-appearance: none;
+            background-color: #1a1d26;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%239aa3b5' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            color: #f4f6fb;
+            border: 1px solid #2c3140;
+            border-radius: 8px;
+            padding: 6px 32px 6px 12px;
+            font-size: 13px;
+            font-family: inherit;
+            cursor: pointer;
+        }
+        .lang-switch select:focus {
+            outline: 2px solid #6f8cff;
+            outline-offset: 2px;
+        }
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .lang-panel { display: none !important; }
+        html[data-doc-lang="zh-Hans"] .lang-panel[data-lang="zh-Hans"],
+        html:not([data-doc-lang]) .lang-panel[data-lang="zh-Hans"],
+        html[data-doc-lang="zh-Hant"] .lang-panel[data-lang="zh-Hant"],
+        html[data-doc-lang="en"] .lang-panel[data-lang="en"] {
+            display: block !important;
+        }
+        .lang-panel[hidden] { display: none !important; }
+
+    </style>
+</head>
+<body>
+
+<div class="lang-switch">
+    <label for="lang-select" class="visually-hidden">Language / 语言 / 語言</label>
+    <select id="lang-select" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="en">English</option>
+    </select>
+</div>
+
+<div class="container">
+
+    <div class="lang-panel" data-lang="zh-Hans">
+        <h1>锁屏待办-实时查看待办清单 隐私政策</h1>
+        <p class="meta">应用版本 1.0　更新日期 2026-11-21（Asia/Shanghai）</p>
+
+        <div class="highlight">
+            <p>请在使用本应用前阅读本政策。首次启动时，你需要勾选并点击「同意并继续」后才能进入应用。统计分析仅在你同意之后才会启动。</p>
+        </div>
+
+        <h2>一、适用范围</h2>
+        <p>本政策适用于应用「锁屏待办-实时查看待办清单」（繁体界面名称：鎖屏待辦-即時查看待辦清單，英语界面名称：Lock Screen To-Do，版本 1.0）。应用 Bundle ID 为 <span class="placeholder">jin.shuang.lktodo</span>。本应用支持 iPhone 与 iPad，需 iOS 17.0 或更高版本。iPhone 仅竖屏；iPad 支持四种方向，不强制全屏。主界面在 regular 宽度下居中并限制最大宽度。界面语言跟随系统，目前支持简体中文、繁体中文（zh-Hant）和美国英语。整包免费，无广告、无内购、无需注册或登录。</p>
+        <p>本政策说明我们如何处理与本应用相关的信息，包括保存在你设备上的待办内容、可选的 iCloud 同步，以及在你同意后启用的友盟+ 统计分析。</p>
+
+        <h2>二、待办数据如何保存与同步</h2>
+        <ul>
+            <li>你输入的待办标题、可选到期时间、可选提醒时间，以及完成状态等，保存在你设备本地（通过 App 与小组件共享的本地数据库）。</li>
+            <li>当你已登录同一 Apple ID，且本应用的 iCloud 可用时，上述任务和部分设置会同步到<strong>你的</strong> iCloud 私有库。我们不会为此要求你在本应用内另注册账号，也没有单独的应用服务器来存放这些内容。</li>
+            <li>没有网络或未使用 iCloud 时，添加、勾完和锁屏展示仍然可用，数据只留在本机。</li>
+            <li>退出或切换 iCloud 账号时，本机已有数据不会被自动清空。新账号不会自动带走旧账号的云端库。卸载后重装时，只有已经成功同步到 iCloud 的数据能够恢复；从未上云、只存在本机的数据，卸载后无法恢复。</li>
+            <li>我们不会把待办正文上传到自有服务器，也不会把这些内容用于统计分析。</li>
+        </ul>
+
+        <h2>三、账号、广告与内购</h2>
+        <p>本应用不提供注册或登录，不展示广告，也没有任何内购或订阅。你无需向我们提供姓名、邮箱（除主动联系支持外）、电话或付款信息才能使用核心功能。</p>
+
+        <h2>四、统计分析（友盟+）</h2>
+        <p>为了解使用情况并改进产品，本应用集成了友盟+ 移动统计 SDK，具体组件为 UMCommon 与 UMDevice，渠道为 ios。未集成友盟推送、社会化分享或应用性能监控（U-APM）组件。</p>
+        <p>统计分析仅在你首次启动时阅读相关说明、勾选同意并点击「同意并继续」之后，通过 <span class="placeholder">LockScreenToDoApp.initSDK()</span> 初始化。未同意则无法进入应用，也不会启动统计。后续冷启动会在已同意的前提下再次初始化，以便统计功能继续工作。</p>
+        <table>
+            <thead>
+                <tr><th>项目</th><th>说明</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>SDK 名称</td><td>友盟+ 移动统计 SDK（UMCommon、UMDevice）</td></tr>
+                <tr><td>运营方</td><td>友盟同欣（北京）科技有限公司</td></tr>
+                <tr><td>使用目的</td><td>应用运营统计与分析，用于改进产品</td></tr>
+                <tr><td>收集信息类型</td><td>以友盟官方适用于 iOS 的合规说明为准，可能包括设备信息（例如 IDFV，以及在系统提供时的 IDFA 等设备标识）、网络信息（例如 IP 地址、网络类型）等，用于统计分析；官方说明还提到可能通过地理位置校准报表准确性，并提供基础反作弊能力。本应用未申请定位权限，也未实现 App Tracking Transparency（跟踪授权），不将上述数据用于广告或跨应用追踪。</td></tr>
+                <tr><td>第三方政策</td><td><a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr>
+            </tbody>
+        </table>
+        <p>本应用不把统计分析用于第三方广告、开发者广告或跨应用追踪。</p>
+
+        <h2>五、应用权限与系统能力</h2>
+        <ul>
+            <li><strong>通知：</strong>仅用于你为某条待办设置的可选到期提醒，通知内容包含该待办标题。完成或删除后会取消。首次打开应用不会索取通知权限，只在你打开「本地提醒」时请求。你可以稍后在系统设置中关闭。</li>
+            <li><strong>锁屏 / 主屏幕小组件与实时活动：</strong>用于在锁屏、主屏幕或灵动岛上显示未完成事项并允许直接勾完。锁屏支持圆形和矩形小组件，主屏幕支持小尺寸和中等尺寸；建议优先加入锁屏矩形小组件。应用无法自动把小组件添加到锁屏。实时活动需系统授权，可能被划掉、大约 8 小时后被系统结束，或在系统设置中关闭。没有未完成项时，实时活动会立即结束。可在应用内设置中关闭或重新开启，也可在被划掉后重新显示。较长时间不打开应用时，请以锁屏小组件作为更持久的托底。</li>
+            <li><strong>网络：</strong>在你同意后，统计分析需要联网上报。iCloud 同步在可用时使用网络。无网络时，本地记录和锁屏展示仍可使用。</li>
+            <li>本应用不申请相册、相机、麦克风、通讯录、定位或跟踪（ATT）权限。</li>
+            <li>待办标题最长 200 字。可在设置中选择是否在锁屏表面隐藏已完成事项。</li>
+        </ul>
+
+        <h2>六、我们不会出于自身运营而收集的信息</h2>
+        <p>除你主动来信时提供的联系内容，以及上一节所述、在你同意后由友盟+ 收集的统计分析信息外，我们不会收集你的通讯录、精确位置、相册、付款信息或健康数据。待办内容按第二节所述保存在你的设备或你的 iCloud 中，而不是我们的服务器。</p>
+
+        <h2>七、数据安全</h2>
+        <p>本地数据存放在系统提供的应用与 App Group 容器中。可选同步使用 Apple 的 iCloud / CloudKit 私有库。统计分析由友盟+ 按其政策与安全措施处理。请同时妥善保管你的 Apple ID 与设备锁定方式。</p>
+
+        <h2>八、儿童隐私</h2>
+        <p>本应用不以 13 周岁以下儿童为对象。若你是未成年人的监护人，认为我们可能在不知情的情况下处理了相关信息，请通过下文联系方式告知我们。</p>
+
+        <h2>九、政策更新</h2>
+        <p>若本政策有更新，我们会在本页面公布，并调整文首的更新日期。如变更对你的权利有实质影响，我们会以适当方式提示你。</p>
+
+        <h2>十、联系我们</h2>
+        <p>如对本政策或个人信息处理有疑问，请发送邮件至：<span class="placeholder">songlinjsy@126.com</span>。</p>
+
+        <div class="footer-nav">
+            <a href="index.html">首页</a>
+            ·
+            <a href="privacy.html">隐私政策</a>
+            ·
+            <a href="support.html">技术支持</a>
+        </div>
+    </div>
+
+    <div class="lang-panel" data-lang="zh-Hant" hidden>
+        <h1>鎖屏待辦-即時查看待辦清單 隱私政策</h1>
+        <p class="meta">應用版本 1.0　更新日期 2026-11-21（Asia/Shanghai）</p>
+
+        <div class="highlight">
+            <p>請在使用本 App 前閱讀本政策。首次啟動時，你需要勾選並點擊「同意並繼續」後才能進入 App。統計分析僅在你同意之後才會啟動。</p>
+        </div>
+
+        <h2>一、適用範圍</h2>
+        <p>本政策適用於 App「鎖屏待辦-即時查看待辦清單」（簡體介面名稱：锁屏待办-实时查看待办清单，英語介面名稱：Lock Screen To-Do，版本 1.0）。應用 Bundle ID 為 <span class="placeholder">jin.shuang.lktodo</span>。本 App 支援 iPhone 與 iPad，需 iOS 17.0 或更高版本。iPhone 僅直向；iPad 支援四個方向，不強制全螢幕。主介面在 regular 寬度下置中並限制最大寬度。介面語言跟隨系統，目前支援簡體中文、繁體中文（zh-Hant）和美國英語。整包免費，無廣告、無內購、無需註冊或登入。</p>
+        <p>本政策說明我們如何處理與本 App 相關的資訊，包括保存在你裝置上的待辦內容、可選的 iCloud 同步，以及在你同意後啟用的友盟+ 統計分析。</p>
+
+        <h2>二、待辦資料如何保存與同步</h2>
+        <ul>
+            <li>你輸入的待辦標題、可選到期時間、可選提醒時間，以及完成狀態等，保存在你裝置本機（透過 App 與小工具共享的本機資料庫）。</li>
+            <li>當你已登入同一個 Apple ID，且本 App 的 iCloud 可用時，上述任務和部分設定會同步到<strong>你的</strong> iCloud 私有庫。我們不會為此要求你在本 App 內另註冊帳號，也沒有單獨的應用伺服器來存放這些內容。</li>
+            <li>沒有網路或未使用 iCloud 時，新增、勾選完成和鎖定畫面展示仍然可用，資料只留在本機。</li>
+            <li>退出或切換 iCloud 帳號時，本機已有資料不會被自動清除。新帳號不會自動帶走舊帳號的雲端資料庫。刪除 App 後重新安裝時，只有已經成功同步到 iCloud 的資料能夠還原；從未上雲、只存在本機的資料，刪除後無法還原。</li>
+            <li>我們不會把待辦正文上傳到自有伺服器，也不會把這些內容用於統計分析。</li>
+        </ul>
+
+        <h2>三、帳號、廣告與內購</h2>
+        <p>本 App 不提供註冊或登入，不展示廣告，也沒有任何內購或訂閱。你無需向我們提供姓名、電子郵件（除主動聯絡支援外）、電話或付款資訊才能使用核心功能。</p>
+
+        <h2>四、統計分析（友盟+）</h2>
+        <p>為了解使用情況並改進產品，本 App 已整合友盟+ 行動統計 SDK，具體元件為 UMCommon 與 UMDevice，渠道為 ios。未整合友盟推送、社會化分享或應用效能監控（U-APM）元件。</p>
+        <p>統計分析僅在你首次啟動時閱讀相關說明、勾選同意並點擊「同意並繼續」之後，透過 <span class="placeholder">LockScreenToDoApp.initSDK()</span> 初始化。未同意則無法進入 App，也不會啟動統計。後續冷啟動會在已同意的前提下再次初始化，以便統計功能繼續運作。</p>
+        <table>
+            <thead>
+                <tr><th>項目</th><th>說明</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>SDK 名稱</td><td>友盟+ 行動統計 SDK（UMCommon、UMDevice）</td></tr>
+                <tr><td>營運方</td><td>友盟同欣（北京）科技有限公司</td></tr>
+                <tr><td>使用目的</td><td>應用營運統計與分析，用於改進產品</td></tr>
+                <tr><td>收集資訊類型</td><td>以友盟官方適用於 iOS 的合規說明為準，可能包括裝置資訊（例如 IDFV，以及在系統提供時的 IDFA 等裝置識別碼）、網路資訊（例如 IP 位址、網路類型）等，用於統計分析；官方說明還提到可能透過地理位置校準報表準確性，並提供基礎反作弊能力。本 App 未申請定位權限，也未實作 App Tracking Transparency（追蹤授權），不將上述資料用於廣告或跨 App 追蹤。</td></tr>
+                <tr><td>第三方政策</td><td><a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr>
+            </tbody>
+        </table>
+        <p>本 App 不把統計分析用於第三方廣告、開發者廣告或跨 App 追蹤。</p>
+
+        <h2>五、應用權限與系統能力</h2>
+        <ul>
+            <li><strong>通知：</strong>僅用於你為某則待辦設定的可選到期提醒，通知內容包含該待辦標題。完成或刪除後會取消。首次打開 App 不會索取通知權限，只在你打開「本機提醒」時請求。你可以稍後在系統設定中關閉。</li>
+            <li><strong>鎖定畫面 / 主畫面小工具與即時動態：</strong>用於在鎖定畫面、主畫面或動態島上顯示未完成事項並允許直接勾選完成。鎖定畫面支援圓形和矩形小工具，主畫面支援小尺寸和中等尺寸；建議優先加入鎖定畫面矩形小工具。App 無法自動把小工具加到鎖定畫面。即時動態需系統授權，可能被劃掉、大約 8 小時後被系統結束，或在系統設定中關閉。沒有未完成項時，即時動態會立即結束。可在 App 內設定中關閉或重新開啟，也可在被劃掉後重新顯示。較長時間不打開 App 時，請以鎖定畫面小工具作為更持久的備援。</li>
+            <li><strong>網路：</strong>在你同意後，統計分析需要連網回報。iCloud 同步在可用時使用網路。無網路時，本機記錄和鎖定畫面展示仍可使用。</li>
+            <li>本 App 不申請相簿、相機、麥克風、通訊錄、定位或追蹤（ATT）權限。</li>
+            <li>待辦標題最長 200 字。可在設定中選擇是否在鎖定畫面表面上隱藏已完成事項。</li>
+        </ul>
+
+        <h2>六、我們不會出於自身營運而收集的資訊</h2>
+        <p>除你主動來信時提供的聯絡內容，以及上一節所述、在你同意後由友盟+ 收集的統計分析資訊外，我們不會收集你的通訊錄、精確位置、相簿、付款資訊或健康資料。待辦內容按第二節所述保存在你的裝置或你的 iCloud 中，而不是我們的伺服器。</p>
+
+        <h2>七、資料安全</h2>
+        <p>本機資料存放在系統提供的應用與 App Group 容器中。可選同步使用 Apple 的 iCloud / CloudKit 私有庫。統計分析由友盟+ 按其政策與安全措施處理。請同時妥善保管你的 Apple ID 與裝置鎖定方式。</p>
+
+        <h2>八、兒童隱私</h2>
+        <p>本 App 不以 13 歲以下兒童為對象。若你是未成年人的監護人，認為我們可能在不知情的情況下處理了相關資訊，請透過下文聯絡方式告知我們。</p>
+
+        <h2>九、政策更新</h2>
+        <p>若本政策有更新，我們會在本頁面公布，並調整文首的更新日期。如變更對你的權利有實質影響，我們會以適當方式提示你。</p>
+
+        <h2>十、聯絡我們</h2>
+        <p>如對本政策或個人資訊處理有疑問，請發送電子郵件至：<span class="placeholder">songlinjsy@126.com</span>。</p>
+
+        <div class="footer-nav">
+            <a href="index.html">首頁</a>
+            ·
+            <a href="privacy.html">隱私政策</a>
+            ·
+            <a href="support.html">技術支援</a>
+        </div>
+    </div>
+
+    <div class="lang-panel" data-lang="en" hidden>
+        <h1>Lock Screen To-Do Privacy Policy</h1>
+        <p class="meta">App version 1.0　Updated 2026-11-21 (Asia/Shanghai)</p>
+
+        <div class="highlight">
+            <p>Please read this policy before using the app. On first launch, you must check the box and tap “Agree and Continue” before you can enter the app. Analytics start only after you agree.</p>
+        </div>
+
+        <h2>1. Scope</h2>
+        <p>This policy applies to the app Lock Screen To-Do (Simplified Chinese name: 锁屏待办-实时查看待办清单; Traditional Chinese name: 鎖屏待辦-即時查看待辦清單; version 1.0). The Bundle ID is <span class="placeholder">jin.shuang.lktodo</span>. The app supports iPhone and iPad and requires iOS 17.0 or later. iPhone is portrait only; iPad supports all four orientations and is not forced into full screen. On regular-width layouts, the main interface is centered and has a maximum width. The interface language follows the system and currently supports Simplified Chinese, Traditional Chinese (zh-Hant), and U.S. English. The app is free, with no ads, in-app purchases, or account sign-up or sign-in.</p>
+        <p>This policy explains how we handle information related to the app, including to-do content stored on your device, optional iCloud sync, and Umeng+ analytics that start only after you agree.</p>
+
+        <h2>2. How to-do data is stored and synced</h2>
+        <ul>
+            <li>To-do titles, optional due times, optional reminder times, and completion status are stored locally on your device (in a local database shared by the app and its widgets).</li>
+            <li>When you are signed in with the same Apple ID and iCloud is available for this app, those tasks and some settings sync to <strong>your</strong> iCloud private database. We do not ask you to create a separate account in this app, and we do not operate a separate app server that stores this content.</li>
+            <li>Without a network or without iCloud, adding items, completing them, and Lock Screen display still work; the data stays on the device.</li>
+            <li>Signing out or switching Apple ID does not automatically erase data already on the device. A new account does not take over the previous account’s cloud library. After you delete and reinstall the app, only data that already synced to iCloud can be restored; data that never left the device cannot be recovered.</li>
+            <li>We do not upload to-do content to our own servers, and we do not use that content for analytics.</li>
+        </ul>
+
+        <h2>3. Accounts, ads, and in-app purchases</h2>
+        <p>The app does not offer sign-up or sign-in, does not show ads, and has no in-app purchases or subscriptions. You do not need to give us your name, email (except if you contact support), phone number, or payment information to use the core features.</p>
+
+        <h2>4. Analytics (Umeng+)</h2>
+        <p>To understand usage and improve the product, the app includes the Umeng+ mobile analytics SDK, specifically UMCommon and UMDevice, with the channel set to ios. It does not include Umeng push, social sharing, or app performance monitoring (U-APM).</p>
+        <p>Analytics start only after you read the notice on first launch, check the agreement box, and tap “Agree and Continue,” at which point initialization runs through <span class="placeholder">LockScreenToDoApp.initSDK()</span>. If you do not agree, you cannot enter the app and analytics do not start. Later cold launches initialize again only if you have already agreed, so analytics can continue to work.</p>
+        <table>
+            <thead>
+                <tr><th>Item</th><th>Details</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>SDK name</td><td>Umeng+ mobile analytics SDK (UMCommon, UMDevice)</td></tr>
+                <tr><td>Operator</td><td>Umeng Tongxin (Beijing) Technology Co., Ltd.</td></tr>
+                <tr><td>Purpose</td><td>Operational statistics and analysis, used to improve the product</td></tr>
+                <tr><td>Types of information collected</td><td>As described in Umeng’s official iOS compliance documentation, this may include device information (such as IDFV, and IDFA or similar identifiers when the system provides them) and network information (such as IP address and network type) for analytics. The official documentation also notes that geographic location may be used to calibrate reporting accuracy, and that basic anti-fraud capabilities may be provided. This app does not request location permission and has not implemented App Tracking Transparency (tracking authorization). The data is not used for advertising or cross-app tracking.</td></tr>
+                <tr><td>Third-party policy</td><td><a href="https://www.umeng.com/page/policy" rel="noopener noreferrer">https://www.umeng.com/page/policy</a></td></tr>
+            </tbody>
+        </table>
+        <p>The app does not use analytics for third-party ads, developer ads, or cross-app tracking.</p>
+
+        <h2>5. Permissions and system capabilities</h2>
+        <ul>
+            <li><strong>Notifications:</strong> Used only for the optional due reminders you set on a to-do. The notification includes that to-do’s title. Completing or deleting the item cancels the notification. The first launch does not request notification permission; permission is requested only when you turn on “Local reminder.” You can later turn notifications off in system Settings.</li>
+            <li><strong>Lock Screen / Home Screen widgets and Live Activities:</strong> Used to show incomplete items on the Lock Screen, Home Screen, or Dynamic Island and to let you complete them there. The Lock Screen supports circular and rectangular widgets; the Home Screen supports small and medium widgets. The rectangular Lock Screen widget is recommended. The app cannot add a widget to the Lock Screen for you. Live Activities require system authorization and may be swiped away, ended by the system after about 8 hours, or turned off in Settings. When nothing is left incomplete, the Live Activity ends immediately. You can turn Live Activities off or on in the app’s Settings, and you can show one again after it has been dismissed. If you have not opened the app for a while, use the Lock Screen widget as the more durable fallback.</li>
+            <li><strong>Network:</strong> After you agree, analytics need a network connection to report. iCloud sync uses the network when available. Without a network, local records and Lock Screen display still work.</li>
+            <li>The app does not request access to Photos, Camera, Microphone, Contacts, Location, or tracking (ATT).</li>
+            <li>Titles can be up to 200 characters. In Settings, you can choose whether to hide completed items on Lock Screen surfaces.</li>
+        </ul>
+
+        <h2>6. Information we do not collect for our own operations</h2>
+        <p>Apart from contact details you send us and the analytics information collected by Umeng+ after you agree, as described above, we do not collect your contacts, precise location, photos, payment information, or health data. To-do content is stored on your device or in your iCloud as described in section 2, not on our servers.</p>
+
+        <h2>7. Data security</h2>
+        <p>Local data is stored in the system-provided app and App Group containers. Optional sync uses Apple’s iCloud / CloudKit private database. Analytics are handled by Umeng+ under its policies and security measures. Please also keep your Apple ID and device lock method secure.</p>
+
+        <h2>8. Children’s privacy</h2>
+        <p>This app is not directed at children under 13. If you are a guardian and believe we may have processed related information without knowing, please contact us using the details below.</p>
+
+        <h2>9. Policy updates</h2>
+        <p>If this policy is updated, we will publish the changes on this page and adjust the date at the top. If a change materially affects your rights, we will notify you in an appropriate way.</p>
+
+        <h2>10. Contact us</h2>
+        <p>If you have questions about this policy or our handling of personal information, please email <span class="placeholder">songlinjsy@126.com</span>.</p>
+
+        <div class="footer-nav">
+            <a href="index.html">Home</a>
+            ·
+            <a href="privacy.html">Privacy Policy</a>
+            ·
+            <a href="support.html">Support</a>
+        </div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+  var KEY = "suopingdaiban-doc-lang";
+  var SUPPORTED = ["zh-Hans", "zh-Hant", "en"];
+  var HTML_LANG = { "zh-Hans": "zh-CN", "en": "en", "zh-Hant": "zh-TW" };
+  function fromQuery() {
+    try {
+      var q = new URLSearchParams(window.location.search).get("lang");
+      if (SUPPORTED.indexOf(q) !== -1) return q;
+    } catch (e) {}
+    return null;
+  }
+  function current() {
+    var q = fromQuery();
+    if (q) return q;
+    try {
+      var saved = localStorage.getItem(KEY);
+      if (SUPPORTED.indexOf(saved) !== -1) return saved;
+    } catch (e) {}
+    return "zh-Hans";
+  }
+  function apply(lang, pushQuery) {
+    if (SUPPORTED.indexOf(lang) === -1) lang = "zh-Hans";
+    document.documentElement.lang = HTML_LANG[lang] || "zh-CN";
+    document.documentElement.setAttribute("data-doc-lang", lang);
+    document.querySelectorAll(".lang-panel").forEach(function (el) {
+      el.hidden = el.getAttribute("data-lang") !== lang;
+    });
+    var sel = document.getElementById("lang-select");
+    if (sel && sel.value !== lang) sel.value = lang;
+    var titles = window.DOC_TITLES || {};
+    if (titles[lang]) document.title = titles[lang];
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    if (pushQuery) {
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set("lang", lang);
+        history.replaceState(null, "", url);
+      } catch (e) {}
+    }
+  }
+  function init() {
+    apply(current(), false);
+    var sel = document.getElementById("lang-select");
+    if (sel) sel.addEventListener("change", function () { apply(sel.value, true); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+
+</body>
+</html>
