@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器</title>
+<style>
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
+@media (max-width:640px){
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
+}
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
+</style>
+</head>
+<body>
+<main>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" id="app-name-link" href="https://apps.apple.com/cn/app/%E6%88%8F%E6%9B%B2%E9%94%A3%E9%BC%93-%E6%88%8F%E6%9B%B2%E4%BC%B4%E5%A5%8F-%E7%94%B5%E5%AD%90%E9%94%A3%E9%BC%93%E6%89%93%E5%87%BB%E5%9E%AB-%E8%99%9A%E6%8B%9F%E4%B9%90%E5%99%A8-%E6%BC%94%E5%A5%8F%E6%A8%A1%E6%8B%9F%E5%99%A8/id6836170197?uo=4" target="_blank" rel="noopener" aria-label="戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器 App Store">
+    <img id="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/35/34/923534d6-9199-57bc-4237-2373e7d891a1/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" id="app-name" href="https://apps.apple.com/cn/app/%E6%88%8F%E6%9B%B2%E9%94%A3%E9%BC%93-%E6%88%8F%E6%9B%B2%E4%BC%B4%E5%A5%8F-%E7%94%B5%E5%AD%90%E9%94%A3%E9%BC%93%E6%89%93%E5%87%BB%E5%9E%AB-%E8%99%9A%E6%8B%9F%E4%B9%90%E5%99%A8-%E6%BC%94%E5%A5%8F%E6%A8%A1%E6%8B%9F%E5%99%A8/id6836170197?uo=4" target="_blank" rel="noopener">戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器</a></h1>
+    <p class="meta" id="app-meta">丰富乐器和音效，传统戏曲，京剧，越剧，豫剧，昆曲，京剧 · 版本 1.0 · 更新于 2026-11-18</p>
+  </div>
+</div>
+
+<div class="shot-grid" id="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/ee/e2/42eee2f0-4418-4652-004c-32263bbf50a6/01-stage.png/320x480bb.jpg" alt="戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/53/6a/27536a14-b7c0-7a56-6d40-5c1702d1ff62/02-learn.png/320x480bb.jpg" alt="戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/e9/d5/a2e9d5bb-9cd3-0a5f-f7bb-1982901b6155/03-works.png/320x480bb.jpg" alt="戏曲锣鼓-戏曲伴奏·电子锣鼓打击垫·虚拟乐器·演奏模拟器 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+
+<p class="app-desc" id="app-desc">这是在这台设备上敲戏曲锣鼓。手指按下席位就出声，可以多指同时敲。底部有席位台、选声、案头三页。
+
+预置三场：武场席、文场席、急点席。可以再加一场并改名。锣鼓经铺上去的场次，名称随锣鼓经固定。
+
+可以这样做
+
+· 席位台左侧红钮开始录音，再点一次停止。录的是席位上正在播放的演奏。没有敲出声音时，会提示再敲几下。
+· 点「编席」后，给席位换乐器，改行数、列数、键距、边距、圆角和砖形。按键可以调整顺序，也可以设成收势止音。一个按键最多三个音效。
+· 选声分「单音技法」和「锣鼓经」。技法可以试听并写入当前席位。锣鼓经可以试听，并铺到当前席位。
+· 乐器按鼓、锣、钹、板、铃分组，共二十九件，包括大堂鼓、小堂鼓、板鼓、花盆鼓、战鼓、怀鼓、扁鼓、渔鼓、大锣、小锣、中锣、手锣、汤锣、虎音锣、云锣、筛锣、马锣、铙钹、大钹、小钹、水镲、小镲、梆子、檀板、南梆子、木鱼、简板、碰铃、引磬。技法按乐器提供重击、轻击、边击或闷击。
+· 锣鼓经共四十一段，包括起霸、急急风、慢长锤、快长锤、冲头、乱锤、九锤半、凤点头、夺头、帽儿头、水底鱼、走马、圆场等。铺到席上后可以接着敲。
+· 打开板眼后，板鼓按速度打拍。板式有一板一眼和流水。减号和加号改每分钟拍数。
+· 停止后到案头试听、重命名或删除。分享和导出只在你点下去、并在系统分享面板里选定对象之后，才会把文件交给其他应用。
+· 案头可以导出当前席位，或导入一份预设，覆盖你选定的一场。
+· 设置里可以调主音量、按键触感的轻重、音浪动画、屏幕常亮，以及合成音源提示。
+
+声音从哪来
+
+音源随安装包提供。某个采样没有带在包里时，本机会即时合成一段相近音色，让席位能够出声。合成音色和剧场里的实况录音有差别，也不表示某一剧种的定谱或某一件实物乐器。
+
+数据留在本机
+
+梨园鼓不设账号，不接入广告，也不使用统计、推送或登录组件。演奏偏好、各场席、录音和同意记录只写在这台设备上。开发者服务器不接收这些内容。
+
+录音不打开麦克风，不采集周围的说话声或环境声。录音不会在你未点「录音」时自己开始。删除案头里的一条录音，会同时删掉记录和音频文件。卸载后，沙盒里的设置、席位、录音和同意记录一并清除，开发者处没有可恢复的副本。
+
+使用前需要勾选《隐私政策》和《用户协议》，再点「同意并进入」。未勾选就点这个按钮，会提示先勾选两项。未同意时，不进入席位台，也不开始录音和本地保存。设置里可以再次阅读这两份文本。
+
+联系邮箱
+songlinjsy@126.com
+
+隐私政策
+https://liyuangu-privacy.surge.sh/
+
+技术支持
+https://liyuangu-support.surge.sh/
+</p>
+
+<div class="app-footer">
+  <h2 id="contact-title">联系我们</h2>
+  <p id="contact-sub">欢迎通过邮件与我们联系。</p>
+  <p><a href="mailto:songlinjsy@126.com">songlinjsy@126.com</a></p>
+  <p class="footer-links"><a id="link-privacy" href="https://liyuangu-privacy.surge.sh/" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a id="link-support" href="https://liyuangu-support.surge.sh/" target="_blank" rel="noopener">支持</a></p>
+</div>
+</main>
+
+</body>
+</html>

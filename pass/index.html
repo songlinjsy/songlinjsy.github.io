@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>一键换机-手机克隆专家</title>
+<style>
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
+@media (max-width:640px){
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
+}
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
+</style>
+</head>
+<body>
+<main>
+<div style="display:flex;justify-content:flex-end;margin-bottom:16px">
+  <label style="font-size:13px;color:var(--muted)">语言
+    <select id="detail-lang" data-lang-switch style="margin-left:8px"><option value="zh-Hans" selected>zh-Hans</option><option value="zh-Hant">zh-Hant</option></select>
+  </label>
+</div>
+<div class="app-hero">
+  <a class="app-icon app-store-link" id="app-name-link" href="https://apps.apple.com/cn/app/%E4%B8%80%E9%94%AE%E6%8D%A2%E6%9C%BA-%E6%89%8B%E6%9C%BA%E5%85%8B%E9%9A%86%E4%B8%93%E5%AE%B6/id1560292405?uo=4" target="_blank" rel="noopener" aria-label="一键换机-手机克隆专家 App Store">
+    <img id="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/91/35/3a/91353aeb-35ee-5862-da29-884df79cff5e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="一键换机-手机克隆专家 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" id="app-name" href="https://apps.apple.com/cn/app/%E4%B8%80%E9%94%AE%E6%8D%A2%E6%9C%BA-%E6%89%8B%E6%9C%BA%E5%85%8B%E9%9A%86%E4%B8%93%E5%AE%B6/id1560292405?uo=4" target="_blank" rel="noopener">一键换机-手机克隆专家</a></h1>
+    <p class="meta" id="app-meta">数据迁移专家，一键换机神器 · 版本 1.9 · 更新于 2021-05-23</p>
+  </div>
+</div>
+
+<div class="shot-grid" id="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/28/26/9e/28269ec5-aa02-da4f-986a-3f23d0d6a56a/fd0491d5-07ad-4b8d-8768-95bdb4a94409_22.png/392x696bb.png" alt="一键换机-手机克隆专家 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/2e/cb/61/2ecb61e5-362e-a6cf-6ad5-1492999d4cdd/a77d859d-211f-4e30-9520-614398ad568b_11.png/392x696bb.png" alt="一键换机-手机克隆专家 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/d0/70/69/d07069a0-0a9f-146d-07a6-f9133922bd8b/ced04c27-ab84-4028-99b5-5e2d277b9cd6_33.png/392x696bb.png" alt="一键换机-手机克隆专家 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+
+<p class="app-desc" id="app-desc">手机克隆，是手机换机必备神器，一键传输通讯录、照片、视频至新手机，超实用的手机一键搬家工具！给您便捷换机体验。
+
+传输文件安全，安全，高效。传输文件最高速度可达40MB/s，远超蓝牙传输速度，并且完全不消耗数据流量，解决换机数据难以迁移的难题。
+
+【给您安全、快速、简单、便捷的换机体验】
+1.一键换机
+无论是通讯录个人信息，还是照片、视频等重要数据，都可以从旧手机数据一键迁移到新手机，换机更轻松更方便。
+2.速度超快
+20米内近场直连，传输速度远超蓝牙，数据迁移更便捷。
+3.操作简单
+不用连接电脑、摆脱数据线、一键搞定数据迁移。</p>
+
+<div class="app-footer">
+  <h2 id="contact-title">联系我们</h2>
+  <p id="contact-sub">欢迎通过邮件与我们联系。</p>
+  <p><a href="mailto:songlinjsy@126.com">songlinjsy@126.com</a></p>
+  <p class="footer-links"><a id="link-privacy" href="https://shimo.im/docs/bHeWdxcMB88IPfWi/" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a id="link-support" href="https://shimo.im/docs/RrNmcwVK5YEEoAW1/" target="_blank" rel="noopener">支持</a></p>
+</div>
+</main>
+
+<script>
+const DETAIL = {"locales": [{"locale": "zh-Hans", "name": "一键换机-手机克隆专家", "subtitle": "数据迁移专家，一键换机神器", "description": "手机克隆，是手机换机必备神器，一键传输通讯录、照片、视频至新手机，超实用的手机一键搬家工具！给您便捷换机体验。\n\n传输文件安全，安全，高效。传输文件最高速度可达40MB/s，远超蓝牙传输速度，并且完全不消耗数据流量，解决换机数据难以迁移的难题。\n\n【给您安全、快速、简单、便捷的换机体验】\n1.一键换机\n无论是通讯录个人信息，还是照片、视频等重要数据，都可以从旧手机数据一键迁移到新手机，换机更轻松更方便。\n2.速度超快\n20米内近场直连，传输速度远超蓝牙，数据迁移更便捷。\n3.操作简单\n不用连接电脑、摆脱数据线、一键搞定数据迁移。", "shots": ["https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/28/26/9e/28269ec5-aa02-da4f-986a-3f23d0d6a56a/fd0491d5-07ad-4b8d-8768-95bdb4a94409_22.png/392x696bb.png", "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/2e/cb/61/2ecb61e5-362e-a6cf-6ad5-1492999d4cdd/a77d859d-211f-4e30-9520-614398ad568b_11.png/392x696bb.png", "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/d0/70/69/d07069a0-0a9f-146d-07a6-f9133922bd8b/ced04c27-ab84-4028-99b5-5e2d277b9cd6_33.png/392x696bb.png"], "labels": {"contactTitle": "联系我们", "contactSub": "欢迎通过邮件与我们联系。", "privacy": "隐私", "support": "支持"}}, {"locale": "zh-Hant", "name": "一键换机-手机克隆专家", "subtitle": "数据迁移专家，一键换机神器", "description": "手机克隆，是手机换机必备神器，一键传输通讯录、照片、视频至新手机，超实用的手机一键搬家工具！给您便捷换机体验。\n\n传输文件安全，安全，高效。传输文件最高速度可达40MB/s，远超蓝牙传输速度，并且完全不消耗数据流量，解决换机数据难以迁移的难题。\n\n【给您安全、快速、简单、便捷的换机体验】\n1.一键换机\n无论是通讯录个人信息，还是照片、视频等重要数据，都可以从旧手机数据一键迁移到新手机，换机更轻松更方便。\n2.速度超快\n20米内近场直连，传输速度远超蓝牙，数据迁移更便捷。\n3.操作简单\n不用连接电脑、摆脱数据线、一键搞定数据迁移。", "shots": ["https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/28/26/9e/28269ec5-aa02-da4f-986a-3f23d0d6a56a/fd0491d5-07ad-4b8d-8768-95bdb4a94409_22.png/392x696bb.png", "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/2e/cb/61/2ecb61e5-362e-a6cf-6ad5-1492999d4cdd/a77d859d-211f-4e30-9520-614398ad568b_11.png/392x696bb.png", "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/d0/70/69/d07069a0-0a9f-146d-07a6-f9133922bd8b/ced04c27-ab84-4028-99b5-5e2d277b9cd6_33.png/392x696bb.png"], "labels": {"contactTitle": "联系我们", "contactSub": "欢迎通过邮件与我们联系。", "privacy": "隐私", "support": "支持"}}], "version": "1.9", "updated": "2021-05-23", "privacy": "https://shimo.im/docs/bHeWdxcMB88IPfWi/", "support": "https://shimo.im/docs/RrNmcwVK5YEEoAW1/", "contactEmail": "songlinjsy@126.com", "storeUrl": "https://apps.apple.com/cn/app/%E4%B8%80%E9%94%AE%E6%8D%A2%E6%9C%BA-%E6%89%8B%E6%9C%BA%E5%85%8B%E9%9A%86%E4%B8%93%E5%AE%B6/id1560292405?uo=4", "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/91/35/3a/91353aeb-35ee-5862-da29-884df79cff5e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg"};
+function applyLocale(locale) {
+  const item = DETAIL.locales.find(x => x.locale === locale) || DETAIL.locales[0];
+  document.documentElement.lang = item.locale.startsWith('zh') ? 'zh-Hans' : (item.locale.startsWith('en') ? 'en' : item.locale);
+  document.title = item.name;
+  document.getElementById('app-name').textContent = item.name;
+  document.getElementById('app-name-link').setAttribute('aria-label', item.name + ' App Store');
+  document.getElementById('app-icon').alt = item.name + (item.locale.startsWith('zh') ? ' 图标' : ' icon');
+  const meta = [];
+  if (item.subtitle) meta.push(item.subtitle);
+  if (DETAIL.version) meta.push((item.locale.startsWith('zh') ? '版本 ' : 'Version ') + DETAIL.version);
+  if (DETAIL.updated) meta.push((item.locale.startsWith('zh') ? '更新于 ' : 'Updated ') + DETAIL.updated);
+  document.getElementById('app-meta').textContent = meta.join(' · ');
+  document.getElementById('app-desc').textContent = item.description || '';
+  const grid = document.getElementById('shot-grid');
+  grid.innerHTML = '';
+  (item.shots || []).slice(0,6).forEach(u => {
+    const img = document.createElement('img');
+    img.src = u; img.alt = item.name + (item.locale.startsWith('zh') ? ' 截图' : ' screenshot');
+    img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+    grid.appendChild(img);
+  });
+  document.getElementById('contact-title').textContent = item.labels.contactTitle;
+  document.getElementById('contact-sub').textContent = item.labels.contactSub;
+  const p = document.getElementById('link-privacy');
+  const s = document.getElementById('link-support');
+  if (p) p.textContent = item.labels.privacy;
+  if (s) s.textContent = item.labels.support;
+}
+document.getElementById('detail-lang').addEventListener('change', (e) => applyLocale(e.target.value));
+<\/script>
+
+</body>
+</html>
