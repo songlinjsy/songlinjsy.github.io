@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>戏曲锣鼓 技术支持 / Opera Percussion Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1a1f;
+      --card: #14292e;
+      --ink: #c7dbd6;
+      --muted: rgba(199, 219, 214, 0.62);
+      --copper: #c79447;
+      --jade: #52b894;
+      --line: rgba(199, 148, 71, 0.28);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 50% -10%, rgba(199, 148, 71, 0.16), transparent 60%),
+        var(--bg);
+      color: var(--ink);
+      font: 17px/1.75 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 22px 80px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--copper); }
+    .lang-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 7px 28px 7px 12px;
+      font: 14px/1.2 inherit;
+      cursor: pointer;
+      background-image: linear-gradient(45deg, transparent 50%, var(--copper) 50%), linear-gradient(135deg, var(--copper) 50%, transparent 50%);
+      background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%;
+      background-size: 5px 5px, 5px 5px;
+      background-repeat: no-repeat;
+    }
+    header { margin-bottom: 28px; }
+    .mark {
+      color: var(--copper);
+      letter-spacing: 0.18em;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 8px 0 10px;
+      font-family: "Songti SC", "Noto Serif SC", serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #f3efe4;
+    }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    section {
+      margin: 0 0 12px;
+      padding: 18px 18px 6px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--copper);
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 1.2em; }
+    li { margin: 0 0 6px; }
+    a { color: var(--jade); }
+    [data-i18n-lang] { display: none; }
+    html[lang="zh-CN"] [data-i18n-lang="zh-Hans"],
+    html[lang="zh-Hant"] [data-i18n-lang="zh-Hant"],
+    html[lang="en"] [data-i18n-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <div class="nav-links">
+        <a href="./index.html" id="nav-home">首页</a>
+        <a href="./privacy.html" id="nav-privacy">隐私政策</a>
+      </div>
+      <label class="lang-wrap" for="lang-select">
+        <span>Language</span>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </div>
+
+    <div data-i18n-lang="zh-Hans">
+      <header>
+        <div class="mark">戏曲锣鼓</div>
+        <h1>技术支持</h1>
+        <p class="meta">戏曲锣鼓席位演奏 · 版本 1.6</p>
+      </header>
+
+      <section>
+        <h2>这是什么</h2>
+        <p>戏曲锣鼓在这台设备上提供戏曲锣鼓席位演奏、技法与锣鼓经试听、板眼节拍、录音保存，以及由你主动发起的文件分享和预设导入。</p>
+        <p>本应用不提供账号、云同步、在线曲库或社交关注。基础功能可以免费使用，另有可选的自动续费会员订阅。音源随安装包提供。部分采样若未随安装包提供，本应用会在本机即时合成相近音色，席位台会显示「部分音源为即时合成」。合成音色与剧场实况录音存在差别。</p>
+      </section>
+
+      <section>
+        <h2>席位台</h2>
+        <p>底部进入「席位台」。手指按下席位即出声，可以多指同时敲。</p>
+        <ul>
+          <li>左侧红钮标题为「录音」。点下去开始，再点红钮上的时间停止。录音写入的是席位上正在播放的演奏。</li>
+          <li>没有录到声音时，会提示「没有录到声音，敲几下席位再点停止」。</li>
+          <li>左侧「编席」进入编排，完成后点「完成」回到演奏。</li>
+          <li>左侧「设置」打开声音、触感、显示和协议。</li>
+          <li>顶部场次名称可以切换场次。加号添加一场，自定义场次可以重命名。</li>
+          <li>锣鼓经场次的名称固定，不能修改。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>编席</h2>
+        <p>点「编席」后，每张席右上角用来更换乐器。席面下面可以改行列、键距、边距、圆角、透明度和砖形。</p>
+        <p>按键可以上移下移调整顺序，清空后从选声写入，或设为收势止音。未填写名称时，按键默认展示乐器名。每个按键最多添加三个音效。</p>
+      </section>
+
+      <section>
+        <h2>选声</h2>
+        <p>底部「选声」分「单音技法」和「锣鼓经」。</p>
+        <ul>
+          <li>单音技法可以试听，并写入当前席位。</li>
+          <li>锣鼓经可以试听，并「铺到席位」。</li>
+          <li>「开启板眼」后，板鼓按速度打拍。板式有「一板一眼」（两拍一轮：第一拍是板，第二拍是眼）和「流水」（四拍都是板，均匀连着打）。减号和加号改每分钟拍数。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>案头</h2>
+        <p>停止录音后，到底部「案头」试听、重命名或删除。删除会同时去掉案头记录和对应音频文件。</p>
+        <p>分享只在你点下去并在系统分享面板中选定对象之后，才会把文件交给其他应用。</p>
+        <p>「席位预设」里可以导出当前席位，或导入预设文件。导入时选择要覆盖的一场，文件只在本机读取。</p>
+      </section>
+
+      <section>
+        <h2>会员订阅</h2>
+        <p>基础功能可免费使用：三套预置席位多指敲击、板眼节拍、二十九件乐器单音试听、前三段锣鼓经试听与铺席，以及案头已有录音的回放、重命名和删除。</p>
+        <p>可选的自动续费会员（周会员、月会员、年会员）解锁：自定义编席与新建场次、全部四十一段锣鼓经试听与铺席、演奏录音与音频分享、席位预设导入与导出。未订阅时点击会员功能会打开订阅页；带免费试用的档位提供 3 天免费试用。</p>
+        <p>订阅通过 Apple 应用内购买完成。除非在当前周期结束前至少 24 小时关闭自动续费，否则订阅会自动续订。你可以在系统「设置 &gt; Apple ID &gt; 订阅」中管理或取消，也可以在订阅页点「恢复购买」；开通会员后，设置里的「会员」一栏会出现「管理订阅」。</p>
+        <p>使用条款（Apple 标准 EULA）：<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+      </section>
+
+      <section>
+        <h2>设置</h2>
+        <ul>
+          <li>主音量作用于席位敲击和试听。</li>
+          <li>按键触感打开后，敲下有声的席位或收势会震动。强弱分轻、中、重。</li>
+          <li>可以开关按键音浪动画、使用时保持屏幕常亮、合成音源提示条。</li>
+          <li>案头一栏显示录音段数和占用。协议一栏可以再次阅读《隐私政策》和《用户协议》。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>录音与数据</h2>
+        <p>录音不打开麦克风，不采集周围的说话声或环境声，也不向系统申请麦克风权限。录音不会在你未点击时自动开始。</p>
+        <p>演奏偏好、席位、录音和同意记录都保存在这台设备上。开发者服务器不接收这些内容，也没有可恢复的副本。卸载本应用会清除沙盒内的设置、席位、录音和同意记录。</p>
+        <p>使用前需要勾选《隐私政策》和《用户协议》并点「同意并进入」。未同意时，本应用不进入席位台，也不开始录音和本地保存。</p>
+      </section>
+
+      <section>
+        <h2>联系</h2>
+        <p>本应用不单独开设在线客服账号。请通过电子邮箱 <a href="mailto:songlinjsy@126.com">songlinjsy@126.com</a> 与开发者联系，并注明应用名称「戏曲锣鼓」以及隐私政策版本号 2026-12-16。</p>
+        <p>隐私政策：<a href="./privacy.html">https://songlinjsy.github.io/xiqbz/privacy.html</a></p>
+      </section>
+    </div>
+
+    <div data-i18n-lang="zh-Hant">
+      <header>
+        <div class="mark">戲曲鑼鼓</div>
+        <h1>技術支援</h1>
+        <p class="meta">戲曲鑼鼓席位演奏 · 版本 1.6</p>
+      </header>
+
+      <section>
+        <h2>這是什麼</h2>
+        <p>戲曲鑼鼓在這台裝置上提供戲曲鑼鼓席位演奏、技法與鑼鼓經試聽、板眼節拍、錄音保存，以及由你主動發起的檔案分享和預設匯入。</p>
+        <p>本應用不提供帳號、雲端同步、線上曲庫或社群關注。基礎功能可以免費使用，另有可選的自動續費會員訂閱。音源隨安裝包提供。部分取樣若未隨安裝包提供，本應用會在本機即時合成相近音色，席位台會顯示「部分音源為即時合成」。合成音色與劇場實況錄音存在差別。</p>
+      </section>
+
+      <section>
+        <h2>席位台</h2>
+        <p>底部進入「席位台」。手指按下席位即出聲，可以多指同時敲。</p>
+        <ul>
+          <li>左側紅鈕標題為「錄音」。點下去開始，再點紅鈕上的時間停止。錄音寫入的是席位上正在播放的演奏。</li>
+          <li>沒有錄到聲音時，會提示「沒有錄到聲音，敲幾下席位再點停止」。</li>
+          <li>左側「編席」進入編排，完成後點「完成」回到演奏。</li>
+          <li>左側「設定」打開聲音、觸感、顯示和協議。</li>
+          <li>頂部場次名稱可以切換場次。加號新增一場，自訂場次可以重新命名。</li>
+          <li>鑼鼓經場次的名稱固定，不能修改。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>編席</h2>
+        <p>點「編席」後，每張席右上角用來更換樂器。席面下面可以改行列、鍵距、邊距、圓角、透明度和磚形。</p>
+        <p>按鍵可以上移下移調整順序，清空後從選聲寫入，或設為收勢止音。未填寫名稱時，按鍵預設展示樂器名。每個按鍵最多新增三個音效。</p>
+      </section>
+
+      <section>
+        <h2>選聲</h2>
+        <p>底部「選聲」分「單音技法」和「鑼鼓經」。</p>
+        <ul>
+          <li>單音技法可以試聽，並寫入當前席位。</li>
+          <li>鑼鼓經可以試聽，並「鋪到席位」。</li>
+          <li>「開啟板眼」後，板鼓按速度打拍。板式有「一板一眼」（兩拍一輪：第一拍是板，第二拍是眼）和「流水」（四拍都是板，均勻連著打）。減號和加號改每分鐘拍數。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>案頭</h2>
+        <p>停止錄音後，到底部「案頭」試聽、重新命名或刪除。刪除會同時去掉案頭記錄和對應音訊檔案。</p>
+        <p>分享只在你點下去並在系統分享面板中選定對象之後，才會把檔案交給其他應用。</p>
+        <p>「席位預設」裡可以匯出當前席位，或匯入預設檔案。匯入時選擇要覆蓋的一場，檔案只在本機讀取。</p>
+      </section>
+
+      <section>
+        <h2>會員訂閱</h2>
+        <p>基礎功能可免費使用：三套預置席位多指敲擊、板眼節拍、二十九件樂器單音試聽、前三段鑼鼓經試聽與鋪席，以及案頭已有錄音的回放、重新命名和刪除。</p>
+        <p>可選的自動續費會員（週會員、月會員、年會員）解鎖：自訂編席與新建場次、全部四十一段鑼鼓經試聽與鋪席、演奏錄音與音訊分享、席位預設匯入與匯出。未訂閱時點擊會員功能會打開訂閱頁；帶免費試用的方案提供 3 天免費試用。</p>
+        <p>訂閱透過 Apple 應用內購買完成。除非在當前週期結束前至少 24 小時關閉自動續費，否則訂閱會自動續訂。你可以在系統「設定 &gt; Apple ID &gt; 訂閱」中管理或取消，也可以在訂閱頁點「恢復購買」；開通會員後，設定裡的「會員」一欄會出現「管理訂閱」。</p>
+        <p>使用條款（Apple 標準 EULA）：<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+      </section>
+
+      <section>
+        <h2>設定</h2>
+        <ul>
+          <li>主音量作用於席位敲擊和試聽。</li>
+          <li>按鍵觸感打開後，敲下有聲的席位或收勢會震動。強弱分輕、中、重。</li>
+          <li>可以開關按鍵音浪動畫、使用時保持螢幕常亮、合成音源提示條。</li>
+          <li>案頭一欄顯示錄音段數和佔用空間。協議一欄可以再次閱讀《隱私政策》和《使用者協議》。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>錄音與資料</h2>
+        <p>錄音不打開麥克風，不採集周圍的說話聲或環境聲，也不向系統申請麥克風權限。錄音不會在你未點擊時自動開始。</p>
+        <p>演奏偏好、席位、錄音和同意記錄都保存在這台裝置上。開發者伺服器不接收這些內容，也沒有可恢復的副本。卸載本應用會清除沙盒內的設定、席位、錄音和同意記錄。</p>
+        <p>使用前需要勾選《隱私政策》和《使用者協議》並點「同意並進入」。未同意時，本應用不進入席位台，也不開始錄音和本機保存。</p>
+      </section>
+
+      <section>
+        <h2>聯絡</h2>
+        <p>本應用不單獨開設線上客服帳號。請透過電子郵箱 <a href="mailto:songlinjsy@126.com">songlinjsy@126.com</a> 與開發者聯絡，並註明應用名稱「戲曲鑼鼓」以及隱私政策版本號 2026-12-16。</p>
+        <p>隱私政策：<a href="./privacy.html">https://songlinjsy.github.io/xiqbz/privacy.html</a></p>
+      </section>
+    </div>
+
+    <div data-i18n-lang="en">
+      <header>
+        <div class="mark">OPERA PERCUSSION</div>
+        <h1>Support</h1>
+        <p class="meta">Chinese Opera Percussion Pad · Version 1.6</p>
+      </header>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Opera Percussion offers on-device Chinese opera percussion pad play, single-sound and pattern previews, Ban Yan tempo, local recording, and user-initiated file sharing and preset import.</p>
+        <p>There are no accounts, cloud sync, online libraries, or social feeds. Core features are free, with an optional auto-renewable membership. Audio samples are bundled with the app; if a sample is not bundled, the device synthesizes a close timbre in real time and shows a synthesized-sound notice on Stage.</p>
+      </section>
+
+      <section>
+        <h2>Stage</h2>
+        <p>Tap Stage in the bottom bar. Press any pad to sound immediately, with full multi-touch support.</p>
+        <ul>
+          <li>Tap the red Record button on the left to start recording playback from the pads, and tap the timer to stop.</li>
+          <li>If no sound was played, the app prompts you to strike a few pads before stopping.</li>
+          <li>Tap Arrange to customize pads and layout, then Done to return to playing.</li>
+          <li>Tap Settings for volume, haptics, display options, membership, and legal documents.</li>
+          <li>Use the top bar to switch sets, tap + to add a custom set, and rename custom sets. Pattern-laid sets keep their fixed pattern names.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Arrange</h2>
+        <p>In Arrange mode, use the corner button on each pad to swap instruments, and adjust rows, columns, spacing, padding, corner radius, opacity, and tile shape below the grid.</p>
+        <p>Reorder pads, clear and write sounds from Sounds, or assign a mute/stop-all pad. Each pad holds up to three layered sounds.</p>
+      </section>
+
+      <section>
+        <h2>Sounds</h2>
+        <p>The Sounds tab includes Single Sounds and Patterns.</p>
+        <ul>
+          <li>Preview 29 Chinese opera drums, gongs, cymbals, clappers, and bells, and write techniques to the active pad.</li>
+          <li>Preview 41 traditional percussion patterns and lay them onto the current stage set.</li>
+          <li>Turn on Ban Yan for wood-clapper tempo in Yi Ban Yi Yan (2-beat cycle) or Liu Shui (steady 4-beat flow), and adjust BPM with − and +.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Works</h2>
+        <p>After stopping a recording, open Works to play back, rename, or delete it. Deleting removes both the Works entry and the audio file.</p>
+        <p>Sharing happens only when you tap Share and choose a destination in the system share sheet. You can also export the current stage preset or import a preset file locally.</p>
+      </section>
+
+      <section>
+        <h2>Membership</h2>
+        <p>Free features: three preset multi-touch stages, Ban Yan tempo, single-sound previews for 29 instruments, the first three patterns to preview and lay, and playback/rename/delete in Works.</p>
+        <p>Optional auto-renewable membership (Weekly, Monthly, Yearly) unlocks custom arranging and new sets, all 41 patterns, recording and audio sharing, and preset import/export. Trial plans include a 3-day free trial.</p>
+        <p>Subscriptions are billed via Apple In-App Purchase and renew automatically unless canceled at least 24 hours before the current period ends. Manage or cancel in iOS Settings &gt; Apple ID &gt; Subscriptions, or tap Restore Purchases on the paywall.</p>
+        <p>Terms of Use (Apple Standard EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+      </section>
+
+      <section>
+        <h2>Settings</h2>
+        <ul>
+          <li>Master volume applies to stage play and sound previews.</li>
+          <li>Haptics vibrate on pad strikes (Light, Medium, Heavy).</li>
+          <li>Toggle ripple animations, keep screen awake, and synthesized-sound notices.</li>
+          <li>View recording count/storage and re-read the Privacy Policy and Terms of Use anytime.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Recording &amp; Privacy</h2>
+        <p>Recording captures internal pad playback only—it never opens the microphone or requests microphone permission. Preferences, stages, recordings, and consent records stay on your device; uninstalling removes all local sandbox data.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>For questions, membership help, or restore issues, email <a href="mailto:songlinjsy@126.com">songlinjsy@126.com</a> and include the app name ("Opera Percussion") and Privacy Policy version 2026-12-16.</p>
+        <p>Privacy Policy: <a href="./privacy.html">https://songlinjsy.github.io/xiqbz/privacy.html</a></p>
+      </section>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var KEY = 'xiqbz.lang';
+      var select = document.getElementById('lang-select');
+      var navHome = document.getElementById('nav-home');
+      var navPrivacy = document.getElementById('nav-privacy');
+      var labels = {
+        'zh-Hans': { htmlLang: 'zh-CN', title: '戏曲锣鼓 技术支持', home: '首页', privacy: '隐私政策' },
+        'zh-Hant': { htmlLang: 'zh-Hant', title: '戲曲鑼鼓 技術支援', home: '首頁', privacy: '隱私政策' },
+        'en': { htmlLang: 'en', title: 'Opera Percussion Support', home: 'Home', privacy: 'Privacy Policy' }
+      };
+      function detect() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q && labels[q]) return q;
+        try {
+          var saved = localStorage.getItem(KEY);
+          if (saved && labels[saved]) return saved;
+        } catch (e) {}
+        var nav = (navigator.language || '').toLowerCase();
+        if (nav.indexOf('zh-hant') === 0 || nav.indexOf('zh-tw') === 0 || nav.indexOf('zh-hk') === 0 || nav.indexOf('zh-mo') === 0) return 'zh-Hant';
+        if (nav.indexOf('en') === 0) return 'en';
+        return 'zh-Hans';
+      }
+      function apply(lang) {
+        var cfg = labels[lang] || labels['zh-Hans'];
+        document.documentElement.lang = cfg.htmlLang;
+        document.title = cfg.title;
+        if (navHome) navHome.textContent = cfg.home;
+        if (navPrivacy) navPrivacy.textContent = cfg.privacy;
+        if (select) select.value = lang;
+        try { localStorage.setItem(KEY, lang); } catch (e) {}
+      }
+      apply(detect());
+      if (select) select.addEventListener('change', function () { apply(select.value); });
+    })();
+  </script>
+</body>
+</html>
